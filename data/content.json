@@ -25,13 +25,13 @@
   ],
 
   "promo": {
-    "type": "music",
-    "title": "Maxim Dokalenko & DJ Srot B-Day Party",
-    "subtitle": "Oldskool Tekno Vinyl Mix",
-    "date": "2026-09",
-    "image": "",
-    "link": "https://23vibe.github.io/maxim-dokalenko/#music",
+    "type": "event",
+    "title": "X-MASSAGE Party",
+    "subtitle": "powered by Tekforce23 sound",
+    "date": "2026-12-26",
+    "image": "https://23vibe.github.io/maxim-dokalenko/gallery/centrala.jpeg",
+    "link": "https://23vibe.github.io/maxim-dokalenko/gallery/centrala.jpeg",
     "cta": "music ↗",
-    "note": "Hey hey! Check the oldschool tekno vinyl mix recorded for everyone who celebrates a birthday in September!"
+    "note": "Hard Tek & Hard Lyrics mashup"
   }
 }
